@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin | Vandan Holiday</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><b class="logo">🔐 Admin Panel</b><nav><a href="index.html">View Website</a></nav></header>
+<section><h2>⏰ Abhi / Aaj Jana Hai</h2><div id="due"></div>
+  <button class="btn" id="notify">Notification chalu karo</button></section>
+<section><h2>Schedule Add Karo</h2>
+  <form id="tripForm" class="box">
+    <input name="place" placeholder="Place (kahan jana hai)" required>
+    <input name="customer" placeholder="Customer name / mobile">
+    <label>Date aur time <input type="datetime-local" name="when" required></label>
+    <textarea name="note" placeholder="Note"></textarea>
+    <button class="btn">Save</button>
+  </form></section>
+<section><h2>Sab Schedule</h2><div id="trips"></div></section>
+<section><h2>💰 Package Price (sirf Admin)</h2><div id="prices" class="box"></div></section>
+<section><h2>Backup</h2><div class="box">
+  <button class="btn" id="export">Backup Download</button>
+  <label>Backup wapas lao <input type="file" id="import" accept=".json"></label></div></section>
+<script src="data.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

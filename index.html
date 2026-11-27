@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vandan Holiday | Thailand, Vietnam, Bali Tours</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <b class="logo">✈️ Vandan Holiday</b>
+  <nav><a href="#packages">Packages</a><a href="#why">Why Us</a><a href="#contact">Contact</a></nav>
+</header>
+<section class="hero">
+  <div>
+    <span class="tag">🌏 Thailand · Vietnam · Bali</span>
+    <h1>Sapno Wali Chhutti,<br><em>Vandan Holiday</em> Ke Saath</h1>
+    <p>Beaches, islands and sunsets, planned around your dates.</p>
+    <a class="btn" href="#packages">Explore Packages</a> <a class="btn ghost" href="#contact">Plan My Trip</a>
+  </div>
+</section>
+<section id="packages"><h2>Our Packages</h2><div id="cards" class="grid"></div></section>
+<section id="why"><h2>Why Choose Us</h2>
+  <div class="grid">
+    <div class="box">🧳<h3>Custom Plans</h3><p>Trip planned around your dates and group.</p></div>
+    <div class="box">🏨<h3>Hotel & Transfers</h3><p>Arranged together in one package.</p></div>
+    <div class="box">💬<h3>Easy Contact</h3><p>Ask us anything before you book.</p></div>
+  </div>
+</section>
+<section id="how"><h2>3 Easy Steps</h2>
+  <div class="grid">
+    <div class="box step"><b>1</b><h3>Choose</h3><p>Pick your destination.</p></div>
+    <div class="box step"><b>2</b><h3>Inquire</h3><p>Send your dates on WhatsApp.</p></div>
+    <div class="box step"><b>3</b><h3>Travel</h3><p>Confirm your plan and pack your bags.</p></div>
+  </div>
+</section>
+<section id="contact"><h2>Send Inquiry</h2>
+  <form id="form" class="box">
+    <input name="name" placeholder="Your name" required>
+    <input name="mobile" placeholder="Mobile number" pattern="[0-9+ ]{10,15}" required>
+    <select name="pkg" id="pkgSelect"></select>
+    <label>Travel date <input type="date" name="date" required></label>
+    <input type="number" name="people" min="1" placeholder="Number of people" required>
+    <textarea name="msg" placeholder="Message (optional)"></textarea>
+    <button class="btn">Send on WhatsApp</button>
+  </form>
+</section>
+<footer><p id="foot"></p></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
